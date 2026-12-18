@@ -1,0 +1,77 @@
+{
+  "sailing": "Adriatic Loop (fictional)",
+  "ports": [
+    {
+      "name": "Valletta",
+      "arrive": "08:00",
+      "depart": "18:00",
+      "tender": false,
+      "excursion_hours": 6
+    },
+    {
+      "name": "Kotor",
+      "arrive": "07:00",
+      "depart": "15:00",
+      "tender": true,
+      "excursion_hours": 5
+    },
+    {
+      "name": "Dubrovnik",
+      "arrive": "09:00",
+      "depart": "17:30",
+      "tender": false,
+      "excursion_hours": 7
+    },
+    {
+      "name": "Corfu",
+      "arrive": "10:00",
+      "depart": "16:00",
+      "tender": false,
+      "excursion_hours": 4
+    },
+    {
+      "name": "Bari",
+      "arrive": "13:00",
+      "depart": "16:30",
+      "tender": false,
+      "excursion_hours": 3
+    },
+    {
+      "name": "Split",
+      "arrive": "08:30",
+      "depart": "20:00",
+      "tender": false,
+      "excursion_hours": 8
+    }
+  ],
+  "cabins": [
+    {
+      "type": "Inside",
+      "deck": 6,
+      "price": 899,
+      "sqm": 14,
+      "midship": false
+    },
+    {
+      "type": "Oceanview",
+      "deck": 8,
+      "price": 1199,
+      "sqm": 17,
+      "midship": true
+    },
+    {
+      "type": "Balcony",
+      "deck": 10,
+      "price": 1399,
+      "sqm": 21,
+      "midship": true
+    },
+    {
+      "type": "Suite",
+      "deck": 12,
+      "price": 3299,
+      "sqm": 38,
+      "midship": false
+    }
+  ]
+}
